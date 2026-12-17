@@ -20,7 +20,29 @@ Everything here is free: Blender, Python, Node, OpenStreetMap, the elevation til
 4. **Forma in Claude Desktop:** double-click `forma\dist\forma.mcpb` and press Install. It shows under
    Settings > Extensions as "Forma 3D". (In Claude Code, the kit's `.mcp.json` already has it.)
 
-## Use it
+## Get the kit
+
+On this page press **Code > Download ZIP** and unzip it, or `git clone https://github.com/shadiaalkhaledi-dot/street-kit`.
+
+## Connect your Claude
+
+Use **Claude Code** opened on the `street-kit` folder (the **Code** tab in Claude Desktop, or `claude` in a
+terminal inside the folder). Run `setup.cmd` once first. Claude Code then reads this kit's `CLAUDE.md`, so it knows
+the whole pipeline, can run the commands and look at the renders, and Forma is already connected through the
+kit's `.mcp.json`. A plain Claude Desktop chat with the Forma extension can model your building but cannot run
+Blender, so Claude Code is the way to go.
+
+**Your first message to Claude:**
+
+> Read README.md and CLAUDE.md. Then get the real context for my site at "&lt;paste a Google Maps link or lat, lon&gt;"
+> with a 200 m radius into projects/mysite/site.json, run a fast preview, and show me the renders. Then let's model
+> my building in Forma: &lt;describe it, e.g. "a 6-storey block with a 2-storey podium and a set-back top floor"&gt;.
+> Put it on the plot and render again.
+
+Then just talk to it: "make the main street a boulevard", "add balconies to the building next door",
+"render at 5 pm in December", "make the tower 4 floors higher", "give me a street-level view from the corner".
+
+## Use it yourself (the commands Claude runs)
 
 **A real place:**
 ```

@@ -1,0 +1,17 @@
+{
+  "about": "Example: a corner plot where two streets cross. Metres; x east, y north. Edit and run  run corner",
+  "verts": [["A", 9, 9], ["B", 39, 9], ["C", 39, 35], ["D", 9, 35]],
+  "ways": [
+    {"id": "main", "name": "Main Street", "pts": [[-90, 0], [90, 0]], "preset": "bike",
+     "cross": {"side": "signals"}},
+    {"id": "side", "name": "Side Street", "pts": [[0, -90], [0, 90]], "preset": "parking"}
+  ],
+  "context": [
+    {"id": "b1", "kind": "building", "pts": [[-40, 10], [-10, 10], [-10, 36], [-40, 36]], "floors": 6, "detail": {"balconies": true}},
+    {"id": "b2", "kind": "building", "pts": [[-40, -40], [-10, -40], [-10, -10], [-40, -10]], "floors": 4},
+    {"id": "b3", "kind": "building", "pts": [[10, -36], [44, -36], [44, -10], [10, -10]], "floors": 9, "detail": {"windows": true, "canopy": true}},
+    {"id": "b4", "kind": "building", "pts": [[44, 9], [70, 9], [70, 35], [44, 35]], "floors": 5, "detail": {}},
+    {"id": "p1", "kind": "park", "pts": [[9, 40], [39, 40], [39, 60], [9, 60]]}
+  ],
+  "my_building": {"floors": 8, "floor_height": 3.2, "setback": 2.0}
+}

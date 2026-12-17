@@ -1,0 +1,6 @@
+# A quick massing in Forma (Claude writes these for you). Metres, z up, centred on (0, 0) = the plot's centre.
+# Export ALL parts with --scene (CLI) or scene: true (Claude Desktop), as a .glb next to your site.json,
+# then in site.json:  "my_building": {"model": "tower.glb", "height": 38}
+podium = box(30, 22, 7) | mat("stone", color=(0.80, 0.74, 0.62), roughness=0.8) | align(z, min, 0)
+tower = box(18, 16, 30) | mat("glass", color=(0.35, 0.50, 0.62), metallic=0.3, roughness=0.1) | align(z, min, 7)
+crown = box(20, 18, 1.2) | mat("stone", color=(0.80, 0.74, 0.62), roughness=0.8) | align(z, min, 37)

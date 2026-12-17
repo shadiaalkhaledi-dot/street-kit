@@ -1,0 +1,8 @@
+{
+  "name": "adel-office-forma",
+  "private": true,
+  "description": "Forma (open-source Rust 3D engine, MCP server) for the office: pinned version, installed here so Claude runs it with node (no npx). See README.md.",
+  "dependencies": {
+    "forma-3d": "0.4.5"
+  }
+}

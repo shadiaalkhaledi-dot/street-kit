@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "forma": { "command": "node", "args": ["forma/node_modules/forma-3d/bin/forma-mcp.mjs"] }
+  }
+}

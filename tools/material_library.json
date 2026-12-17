@@ -1,0 +1,528 @@
+{
+  "_about": "Office material library for 3D models and renders. Codes M01.. are what we use when talking ('corner glass = M07'). base = RGB 0-255; rough = roughness 0-1; metal = metallic 0-1; glass = transmission 0-1; texture = none | render | stone | brick | pavers | asphalt | wood | noise; tile = tile size in metres [w, h]; joint = joint colour. Colours read from the CV renders (Al-Teb, Almashwali, Al-Jawban, Attan, Natco). photo = Poly Haven CC0 texture folder in CAD/Assets/polyhaven (photo_size m per repeat, photo_mix 0-1: how much of the photo shows over the base colour). windows = facade window grid in the material (w, h, gap in metres, glass colour); translucent = light passing through (curtains); emit = light strength (lit panels).",
+  "materials": {
+    "white render": {
+      "code": "M01",
+      "base": [
+        238,
+        236,
+        230
+      ],
+      "rough": 0.85,
+      "texture": "render",
+      "photo": "white_stucco",
+      "photo_size": 2.0,
+      "photo_mix": 0.3
+    },
+    "warm white render": {
+      "code": "M02",
+      "base": [
+        245,
+        243,
+        237
+      ],
+      "rough": 0.85,
+      "texture": "render",
+      "photo": "white_stucco",
+      "photo_size": 2.0,
+      "photo_mix": 0.2
+    },
+    "sand stone": {
+      "code": "M03",
+      "base": [
+        204,
+        178,
+        136
+      ],
+      "rough": 0.75,
+      "texture": "stone",
+      "tile": [
+        0.6,
+        0.3
+      ],
+      "joint": [
+        172,
+        148,
+        112
+      ],
+      "photo": "large_sandstone_blocks",
+      "photo_size": 3.0,
+      "photo_mix": 0.18
+    },
+    "beige stone panels": {
+      "code": "M04",
+      "base": [
+        216,
+        193,
+        152
+      ],
+      "rough": 0.7,
+      "texture": "stone",
+      "tile": [
+        1.2,
+        0.6
+      ],
+      "joint": [
+        150,
+        128,
+        94
+      ],
+      "photo": "large_sandstone_blocks",
+      "photo_size": 3.0,
+      "photo_mix": 0.25
+    },
+    "brown stone": {
+      "code": "M05",
+      "base": [
+        150,
+        102,
+        74
+      ],
+      "rough": 0.75,
+      "texture": "stone",
+      "tile": [
+        0.6,
+        0.3
+      ],
+      "joint": [
+        120,
+        84,
+        62
+      ],
+      "photo": "large_sandstone_blocks",
+      "photo_size": 3.0,
+      "photo_mix": 0.22
+    },
+    "terracotta": {
+      "code": "M06",
+      "base": [
+        176,
+        104,
+        72
+      ],
+      "rough": 0.8,
+      "texture": "brick",
+      "tile": [
+        0.24,
+        0.07
+      ],
+      "joint": [
+        200,
+        190,
+        175
+      ]
+    },
+    "blue reflective glass": {
+      "code": "M07",
+      "base": [
+        34,
+        62,
+        96
+      ],
+      "rough": 0.03,
+      "metal": 0.85
+    },
+    "blue glass": {
+      "code": "M08",
+      "base": [
+        120,
+        160,
+        190
+      ],
+      "rough": 0.04,
+      "glass": 0.85
+    },
+    "clear glass": {
+      "code": "M09",
+      "base": [
+        205,
+        225,
+        228
+      ],
+      "rough": 0.02,
+      "glass": 0.95
+    },
+    "frosted glass": {
+      "code": "M10",
+      "base": [
+        225,
+        232,
+        234
+      ],
+      "rough": 0.45,
+      "glass": 0.7
+    },
+    "silver aluminium": {
+      "code": "M11",
+      "base": [
+        176,
+        180,
+        184
+      ],
+      "rough": 0.3,
+      "metal": 1.0
+    },
+    "dark grey aluminium": {
+      "code": "M12",
+      "base": [
+        62,
+        66,
+        70
+      ],
+      "rough": 0.35,
+      "metal": 1.0
+    },
+    "white aluminium": {
+      "code": "M13",
+      "base": [
+        232,
+        232,
+        230
+      ],
+      "rough": 0.4,
+      "metal": 0.2
+    },
+    "interior paint": {
+      "code": "M14",
+      "base": [
+        243,
+        241,
+        236
+      ],
+      "rough": 0.9,
+      "texture": "none",
+      "photo": "white_stucco",
+      "photo_size": 2.0,
+      "photo_mix": 0.15
+    },
+    "concrete pavers": {
+      "code": "M15",
+      "base": [
+        196,
+        190,
+        180
+      ],
+      "rough": 0.85,
+      "texture": "none",
+      "tile": [
+        0.4,
+        0.4
+      ],
+      "joint": [
+        160,
+        154,
+        146
+      ],
+      "photo": "concrete_pavers_02",
+      "photo_size": 2.0,
+      "photo_mix": 0.85
+    },
+    "asphalt": {
+      "code": "M16",
+      "base": [
+        58,
+        60,
+        62
+      ],
+      "rough": 0.95,
+      "texture": "asphalt",
+      "photo": "asphalt_02",
+      "photo_size": 4.0,
+      "photo_mix": 0.9
+    },
+    "kerb stone": {
+      "code": "M17",
+      "base": [
+        168,
+        166,
+        160
+      ],
+      "rough": 0.8,
+      "texture": "stone",
+      "tile": [
+        1.0,
+        0.15
+      ],
+      "joint": [
+        140,
+        138,
+        134
+      ],
+      "photo": "concrete",
+      "photo_size": 2.0,
+      "photo_mix": 0.6
+    },
+    "plain render grey": {
+      "code": "M18",
+      "base": [
+        205,
+        202,
+        196
+      ],
+      "rough": 0.9,
+      "texture": "render",
+      "photo": "white_stucco",
+      "photo_size": 2.5,
+      "photo_mix": 0.25
+    },
+    "oak wood": {
+      "code": "M19",
+      "base": [
+        150,
+        112,
+        76
+      ],
+      "rough": 0.6,
+      "texture": "wood"
+    },
+    "dark stone": {
+      "code": "M20",
+      "base": [
+        88,
+        86,
+        84
+      ],
+      "rough": 0.6,
+      "texture": "stone",
+      "tile": [
+        0.9,
+        0.45
+      ],
+      "joint": [
+        70,
+        68,
+        66
+      ],
+      "photo": "large_sandstone_blocks",
+      "photo_size": 3.0,
+      "photo_mix": 0.25
+    },
+    "road paint": {
+      "code": "M21",
+      "base": [
+        238,
+        238,
+        232
+      ],
+      "rough": 0.6,
+      "texture": "none"
+    },
+    "grass": {
+      "code": "M22",
+      "base": [
+        92,
+        128,
+        66
+      ],
+      "rough": 0.95,
+      "texture": "grass",
+      "photo": "leafy_grass",
+      "photo_size": 2.0,
+      "photo_mix": 0.9
+    },
+    "context grey": {
+      "code": "M23",
+      "base": [
+        122,
+        125,
+        130
+      ],
+      "rough": 0.9,
+      "texture": "render",
+      "photo": "white_stucco",
+      "photo_size": 3.0,
+      "photo_mix": 0.2
+    },
+    "context grey light": {
+      "code": "M24",
+      "base": [
+        150,
+        148,
+        144
+      ],
+      "rough": 0.9,
+      "texture": "render",
+      "photo": "white_stucco",
+      "photo_size": 3.0,
+      "photo_mix": 0.2
+    },
+    "blue tinted glass": {
+      "code": "M25",
+      "base": [
+        96,
+        140,
+        178
+      ],
+      "rough": 0.02,
+      "glass": 0.55,
+      "metal": 0.15
+    },
+    "painted kerb": {
+      "code": "M26",
+      "base": [
+        228,
+        186,
+        40
+      ],
+      "alt": [
+        28,
+        28,
+        30
+      ],
+      "rough": 0.6,
+      "texture": "checker",
+      "tile": [
+        0.5,
+        0.5
+      ]
+    },
+    "sheer curtain": {
+      "code": "M27",
+      "base": [
+        238,
+        233,
+        222
+      ],
+      "rough": 0.9,
+      "translucent": 0.45
+    },
+    "warm light panel": {
+      "code": "M28",
+      "base": [
+        255,
+        238,
+        205
+      ],
+      "rough": 0.5,
+      "emit": 4.0
+    },
+    "yellow road paint": {
+      "code": "M29",
+      "base": [
+        226,
+        180,
+        40
+      ],
+      "rough": 0.6,
+      "texture": "none"
+    },
+    "green bike paint": {
+      "code": "M30",
+      "base": [
+        74,
+        150,
+        92
+      ],
+      "rough": 0.7,
+      "texture": "none"
+    },
+    "linen fabric": {
+      "code": "M31",
+      "base": [
+        158,
+        146,
+        128
+      ],
+      "rough": 0.95,
+      "texture": "none"
+    },
+    "black screen": {
+      "code": "M32",
+      "base": [
+        12,
+        12,
+        14
+      ],
+      "rough": 0.08,
+      "texture": "none"
+    },
+    "acm white": {
+      "code": "M33",
+      "base": [
+        244,
+        244,
+        242
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm silver": {
+      "code": "M34",
+      "base": [
+        196,
+        198,
+        200
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm champagne": {
+      "code": "M35",
+      "base": [
+        206,
+        190,
+        160
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm bronze": {
+      "code": "M36",
+      "base": [
+        122,
+        98,
+        72
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm graphite": {
+      "code": "M37",
+      "base": [
+        68,
+        70,
+        74
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm copper": {
+      "code": "M38",
+      "base": [
+        176,
+        104,
+        70
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm red": {
+      "code": "M39",
+      "base": [
+        170,
+        40,
+        36
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    },
+    "acm blue": {
+      "code": "M40",
+      "base": [
+        46,
+        78,
+        128
+      ],
+      "rough": 0.35,
+      "metal": 0.35,
+      "note": "aluminium composite panel (ACM), design tools 2 FC.3"
+    }
+  }
+}
